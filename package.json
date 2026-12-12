@@ -1,0 +1,9 @@
+{
+  "name": "dernier-debout",
+  "version": "1.0.0",
+  "description": "Mini-jeux FPS multijoueur en ligne (sol qui s'effondre, course aux boulets, football)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
